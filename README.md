@@ -61,4 +61,4 @@ preds = processor.batch_decode(predicted_ids)[0]
 print(preds.replace("[PAD]",""))
 
 ```
-**Test Result**: 32.45 %
+**Test Result**: WER on ~4200 utterance : 32.45 %
