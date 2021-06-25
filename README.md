@@ -5,6 +5,7 @@ datasets:
 metrics:
 - wer
 tags:
+- bn
 - audio
 - automatic-speech-recognition
 - speech
